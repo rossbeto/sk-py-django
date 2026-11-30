@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier; never edit this file by hand (use `sk update`).
+_commit: 9c4d2d9
+_src_path: /home/administrator/Documents/code/prj_skeleton
+author: the sk-py-django authors
+deploy_target: ecs
+description: 'sk-py-django: generated from the skeletons catalog'
+iac: none
+job_executor: celery
+licence: MIT
+package_name: sk_py_django
+port_base: 14200
+project_name: sk-py-django
+project_slug: sk-py-django
+python_version: '3.14'
+template: py-django
+
